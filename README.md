@@ -8,8 +8,8 @@
 
 ## Anggota Tim
 - **Muhammad Fahrur Rozi** (`2401010073`) — Ketua Proyek, Firmware & Integrasi IoT
-- **Said** (`2401010065`) — Perakitan Perangkat Keras, Pengkabelan Daya & Pengujian Lapangan
-- **Pirton** (`2401010085`) — Dashboard IoT, Pencatatan Data & Dokumentasi
+- **Said Rinaldi Putra Sarlin** (`2401010065`) — Perakitan Perangkat Keras, Pengkabelan Daya & Pengujian Lapangan
+- **Pirton Gading** (`2401010085`) — Dashboard IoT, Pencatatan Data & Dokumentasi
 
 ---
 
